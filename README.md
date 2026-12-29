@@ -4,9 +4,9 @@ Use provided GitHub Actions workflow recipes (`.github/workflows/*.yml`) to buil
 
 ## Supported Workflow Tools
 
-| Tool | CI Status | Spack |
+| Tool | CI Status / Last Run | Spack |
 | :--- | :--- | :--- |
-| [PSI/J: Portable Submission Interface for Jobs](#psij-portable-submission-interface-for-jobs) | [![spack-psij](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-psij.yml/badge.svg)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-psij.yml) | [![spack](https://img.shields.io/spack/v/py-psij-python)](https://packages.spack.io/package.html?name=py-psij-python) |
+| [PSI/J: Portable Submission Interface for Jobs](#psij-portable-submission-interface-for-jobs) | [![spack-psij](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-psij.yml/badge.svg)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-psij.yml) [![last run](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBNL-PESO-Hub%2Fworkflow-spack-pkgs%2Factions%2Fworkflows%2Fspack-psij.yml%2Fruns%3Fper_page%3D1&query=%24.workflow_runs%5B0%5D.run_started_at&label=&color=grey)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-psij.yml) | [![spack](https://img.shields.io/spack/v/py-psij-python)](https://packages.spack.io/package.html?name=py-psij-python) |
 
 ### PSI/J: Portable Submission Interface for Jobs
 
@@ -20,10 +20,10 @@ Documentation: https://exaworks.org/psij-python/
 
 ## Legacy Tools/Packages
 
-| Tool | CI Status | Spack |
+| Tool | CI Status / Last Run | Spack |
 | :--- | :--- | :--- |
-| [RADICAL-Pilot](#radical-pilot) | [![spack-radical-pilot](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-pilot.yml/badge.svg)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-pilot.yml) | [![spack](https://img.shields.io/spack/v/py-radical-pilot)](https://packages.spack.io/package.html?name=py-radical-pilot) |
-| [RADICAL-EnTK](#radical-entk) | [![spack-radical-entk](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-entk.yml/badge.svg)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-entk.yml) | [![spack](https://img.shields.io/spack/v/py-radical-entk)](https://packages.spack.io/package.html?name=py-radical-entk) |
+| [RADICAL-Pilot](#radical-pilot) | [![spack-radical-pilot](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-pilot.yml/badge.svg)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-pilot.yml) [![last run](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBNL-PESO-Hub%2Fworkflow-spack-pkgs%2Factions%2Fworkflows%2Fspack-radical-pilot.yml%2Fruns%3Fper_page%3D1&query=%24.workflow_runs%5B0%5D.run_started_at&label=&color=grey)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-pilot.yml) | [![spack](https://img.shields.io/spack/v/py-radical-pilot)](https://packages.spack.io/package.html?name=py-radical-pilot) |
+| [RADICAL-EnTK](#radical-entk) | [![spack-radical-entk](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-entk.yml/badge.svg)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-entk.yml) [![last run](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FBNL-PESO-Hub%2Fworkflow-spack-pkgs%2Factions%2Fworkflows%2Fspack-radical-entk.yml%2Fruns%3Fper_page%3D1&query=%24.workflow_runs%5B0%5D.run_started_at&label=&color=grey)](https://github.com/BNL-PESO-Hub/workflow-spack-pkgs/actions/workflows/spack-radical-entk.yml) | [![spack](https://img.shields.io/spack/v/py-radical-entk)](https://packages.spack.io/package.html?name=py-radical-entk) |
 
 ### RADICAL-Pilot
 
